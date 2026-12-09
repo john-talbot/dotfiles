@@ -204,6 +204,8 @@ for name in pairs(require("render-markdown").default.link.custom) do
   plain_link_icons[name] = { icon = "" }
 end
 require("render-markdown").setup({
+  -- Off by default; <Leader>mr toggles it per buffer
+  enabled = false,
   heading = { sign = false, icons = { "# ", "## ", "### ", "#### ", "##### ", "###### " } },
   code = { sign = false },
   checkbox = { unchecked = { icon = "☐ " }, checked = { icon = "☑ " } },
